@@ -1,0 +1,137 @@
+/* Base Layout */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: linear-gradient(
+    270deg,
+    #ff6b6b,
+    #f8c471,
+    #48c9b0,
+    #5dade2,
+    #af7ac5
+  );
+  background-size: 1000% 1000%;
+  animation: gradientShift 18s ease infinite;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Animated Background */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Logo */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter, transform;
+  transition: transform 0.4s ease, filter 0.4s ease;
+  filter: drop-shadow(0 0 1em rgba(255, 255, 255, 0.5));
+}
+
+.logo:hover {
+  transform: scale(1.15) rotate(8deg);
+  filter: drop-shadow(0 0 2em rgba(255, 255, 255, 0.9));
+}
+
+/* Spinning animation for React logo */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 12s linear;
+  }
+}
+
+/* Card */
+.card {
+  padding: 2em;
+  margin: 2em auto;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(255, 255, 255, 0.2);
+}
+
+/* Text */
+.read-the-docs {
+  color: #ffeaa7;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.read-the-docs:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #ffeaa7;
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #ff9ff3, #feca57, #1dd1a1, #5f27cd);
+  background-size: 300% 300%;
+  color: #fff;
+  border: none;
+  padding: 0.8em 1.8em;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: buttonGradient 10s ease infinite;
+}
+
+@keyframes buttonGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+/* Links */
+a {
+  color: #f1f2f6;
+  text-decoration: none;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
